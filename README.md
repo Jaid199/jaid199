@@ -20,22 +20,10 @@
 
 ---
 
-## 🧠 About Me (Explain Like I’m 5 👶)
-
-I like to **teach computers how to think** 🤖  
-I build websites 🌐  
-I train machines to **catch bad guys** (phishing attacks) 🎣🚫  
-And I love learning new tech while doing it 🎓✨
-
----
-
 ## 🛠️ What I’m Working On Right Now
 
 🧪 **Final Year Project (FYP)**  
 → 🛡️ **Phishing Detector using Machine Learning**
-
-🧠 **RAG System**  
-→ Helping AI find the _right answers_ from lots of documents 📚🤖
 
 ---
 
@@ -70,6 +58,6 @@ And I love learning new tech while doing it 🎓✨
 🌐 HTML/CSS      ██████████
 🎨 Tailwind      █████████
 📘 TypeScript    ████████
-📊 R             ██████
+📊 R             ████
 🐹 Golang        ███ (loading...)
 ```
