@@ -15,7 +15,6 @@
 ## 👋 Hey! I’m **Jaid**
 
 🎓 Final Year **Computer Science Student** at **MNU**  
-💼 **Tech Intern** at **BML**  
 🏴‍☠️ One Piece fan | Brook Enthusiast | Music + Code = Life
 
 ---
